@@ -1,0 +1,15 @@
+[data-reveal] { opacity: 1 !important; transform: none !important; }
+.line-mask > span { transform: none !important; }
+#mobile-sheet.offline-menu-open,
+#work-panel.offline-menu-open {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+#mobile-sheet.offline-menu-open li,
+#mobile-sheet.offline-menu-open a {
+  opacity: 1 !important;
+  transform: none !important;
+}
+button[aria-pressed]:is([class*="locale"], [class*="lang"]) { display: none; }
